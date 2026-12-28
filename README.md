@@ -1,5 +1,8 @@
 # 🛠️ Engineering Tools (Mühendislik Araçları ve Standartları)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Engineering Tools Banner](assets/banner.jpg)
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
